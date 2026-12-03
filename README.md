@@ -12,7 +12,7 @@
 <p align="center"><sub>
 同步维护于 <a href="https://gitcode.com/LLLAAAAA"><b>GitCode</b></a> 与 <b>GitHub</b> —— 两个阵地内容一致，欢迎在任一平台提 Issue / PR
 <br>
-Also maintained on <a href="https://gitcode.com/LLLAAAAA">GitCode</a> and GitHub — both stay in sync.
+Also maintained on <a href="https://gitcode.com/LLLAAAAA">GitCode</a> and GitHub — both stay in sync.　·　个人站点 <a href="https://revolutionla-bot.github.io/"><b>revolutionla-bot.github.io</b></a>
 </sub></p>
 
 I'm Liu Ang (刘昂, RevolutionLA), an independent developer working across local-first AI tools, open hardware and Ascend/NPU deployment. Six years of R&D at Huawei took me from embedded systems and FPGAs to LLM deployment. Everything here runs offline by default and ships with the whole stack open.
@@ -51,7 +51,7 @@ I'm Liu Ang (刘昂, RevolutionLA), an independent developer working across loca
 | [shijing](https://github.com/RevolutionLA-Bot/shijing) | 诗经与四书：语料清洗 · 字频词频 · 上古音韵脚分析 | [GitCode](https://gitcode.com/LLLAAAAA/shijing) |
 | [PowerToggle](https://github.com/RevolutionLA-Bot/PowerToggle) | Windows 电源与性能模式托盘切换工具 | [GitCode](https://gitcode.com/LLLAAAAA/PowerToggle) |
 | [wetype-ime-linux](https://github.com/RevolutionLA-Bot/wetype-ime-linux) | 微信输入法 WeType 的 fcitx5 插件（fork，GPL-3.0） | [GitCode](https://gitcode.com/LLLAAAAA/wetype-ime-linux) |
-| [RevolutionLA.github.io](https://github.com/RevolutionLA-Bot/RevolutionLA.github.io) | 个人主页源码：无框架、无构建的单页站点 | [GitCode](https://gitcode.com/LLLAAAAA/RevolutionLA.github.io) |
+| [RevolutionLA-Bot.github.io](https://github.com/RevolutionLA-Bot/RevolutionLA-Bot.github.io) | 个人主页源码（无框架、无构建的单页站点），线上：<https://revolutionla-bot.github.io/> | [GitCode](https://gitcode.com/LLLAAAAA/RevolutionLA-Bot.github.io) |
 | [cann-ops-competitions](https://github.com/RevolutionLA-Bot/cann-ops-competitions) | CANN 开源社区竞赛仓（fork） | [GitCode](https://gitcode.com/LLLAAAAA/cann-ops-competitions) |
 
 ---
