@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="刘昂 · RevolutionLA — AI / 硬件 / 云">
+<img src="assets/banner.png" width="100%" alt="刘昂 · RevolutionLA — 本地优先的 AI 工具 / 开源硬件 / 昇腾部署">
 
 <div align="center">
 
