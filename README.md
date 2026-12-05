@@ -7,15 +7,9 @@
 
 </div>
 
-<p align="center"><sub>18 个开源仓库　·　4 条能力线　·　默认离线　·　六年一线研发</sub></p>
+<p align="center"><sub>刘昂 · RevolutionLA　·　18 个开源仓库　·　默认离线　·　六年一线研发　·　同步维护于 <a href="https://gitcode.com/LLLAAAAA"><b>GitCode</b></a> 与 GitHub　·　<a href="https://revolutionla-bot.github.io/"><b>个人站 ↗</b></a></sub></p>
 
-<p align="center"><sub>
-同步维护于 <a href="https://gitcode.com/LLLAAAAA"><b>GitCode</b></a> 与 <b>GitHub</b> —— 两个阵地内容一致，欢迎在任一平台提 Issue / PR
-<br>
-Also maintained on <a href="https://gitcode.com/LLLAAAAA">GitCode</a> and GitHub — both stay in sync.　·　个人站点 <a href="https://revolutionla-bot.github.io/"><b>revolutionla-bot.github.io</b></a>
-</sub></p>
-
-I'm Liu Ang (刘昂, RevolutionLA), an independent developer working across local-first AI tools, open hardware and Ascend/NPU deployment. Six years of R&D at Huawei took me from embedded systems and FPGAs to LLM deployment. Everything here runs offline by default and ships with the whole stack open.
+<p align="center"><sub><i>I build local-first AI tools, open hardware and Ascend/NPU deployment tooling. Six years of R&D at Huawei, now independent. Everything here runs offline by default and ships fully open — maintained on both <a href="https://gitcode.com/LLLAAAAA">GitCode</a> and GitHub.</i></sub></p>
 
 ---
 
