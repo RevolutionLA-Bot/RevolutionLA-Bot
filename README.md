@@ -1,4 +1,5 @@
 <img src="assets/banner.png" width="100%" alt="刘昂 · RevolutionLA — 本地优先的 AI 工具 / 开源硬件 / 昇腾部署">
+<p align="center"><sub>RevolutionLA 是英文署名；账号见横幅：GitHub <a href="https://github.com/RevolutionLA-Bot">RevolutionLA-Bot</a> · GitCode <a href="https://gitcode.com/LLLAAAAA">LLLAAAAA</a></sub></p>
 
 <div align="center">
 
